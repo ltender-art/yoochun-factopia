@@ -48,6 +48,15 @@ gh repo create ltender-art/yoochun-factopia --public \
 
 이후 `git push origin main:gh-pages` 후 Pages 설정을 `gh-pages` 브랜치로 지정합니다.
 
+### C. 저장소를 만든 뒤 한 번에
+
+```bash
+bash deploy.sh        # main·gh-pages 푸시까지
+```
+
+푸시가 `403`으로 막히면 이 저장소가 Pickle의 GitHub 연결에 포함되지 않은 것입니다.
+https://github.com/apps/pickle/installations/new 에서 저장소를 추가하거나 GitHub Desktop으로 한 번만 푸시하면 됩니다.
+
 ## 2027년 2월 오픈 당일 바꿀 것
 
 오픈 전에는 법적 안전장치로 등록번호·사업자번호를 "게시 예정"으로 두었습니다. 오픈일에 아래를 실제 값으로 바꿉니다.
@@ -114,6 +123,7 @@ JSON-LD `RealEstateAgent.address.streetAddress` 에도 호실을 넣습니다.
 | `robots.txt` | 검색·AI 크롤러 허용 + 사이트맵 위치 |
 | `sitemap.xml` | 사이트맵 |
 | `.nojekyll` | GitHub Pages에서 Jekyll 처리 없이 배포 |
+| `deploy.sh` | 저장소를 만든 뒤 `bash deploy.sh`로 main·gh-pages 푸시 |
 
 ## 페이지에 실린 사실과 출처
 
